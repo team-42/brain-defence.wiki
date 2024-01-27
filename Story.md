@@ -1,5 +1,6 @@
-Protagonist: David Downs
 <img src="https://github.com/team-42/brain-defence/blob/main/braindefence/resources/images/story/protagonist.jpg" width="400" />
+
+Protagonist: David Downs
 
 # Level 1 - Waking up
 * Setting: Waking up after a bad sleep.
@@ -52,3 +53,6 @@ Protagonist: David Downs
     > Cool, I even managed to complete a workout before bed and I feel really tired now.
   * [else]
     > Time to head for bed. Tomorrow will be a long day.
+* Events in the level:
+  * [40% brain damage] Wha... What was that? Just a dream... just a dream. Deep breaths, David. It's just your mind playing tricks again. Everything's okay. Just... just gotta shake it off.
+  * [80% brain damage] 
