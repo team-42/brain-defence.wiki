@@ -1,4 +1,4 @@
-# Level 1
+# Level 1 - Waking up
 * Setting: Waking up after a bad sleep.
 * Impressions: Fatigue, Headache, Pressure
 * Intro:
@@ -7,7 +7,7 @@
   * I better get some coffee to get me going.
   * With my headache I'll hardly be able to work, but I have to get those slides done before tomorrow. Maybe I should have some painkillers.
 
-# Level 2
+# Level 2 - A day at the office
 * Setting: A stressful day at the office.
 * Impressions: E-Mails, phone calls, meetings, working on slides
 * Intro:
@@ -16,7 +16,7 @@
   * Can't you just all leave me alone for once? I need to get those slides done.
   * Screw it, I think I should cancel my lunch with Leyla otherwise I'll have to stay here for an eternity.
 
-# Level 3
+# Level 3 - Back home
 * Setting: Evening at home.
 * Impressions: Anxiety, powerlessness, boredom
 * Intro:
