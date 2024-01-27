@@ -29,6 +29,8 @@ In the second iteration we can focus on tower enhancements
 | TikTok Tower | extreme high | high negative | high slow | Tower of Social Media |
 | Insta-Tower | medium | medium negative | small stun | Tower of Social Media |
 | Tower of Key Experience | slow | high positive | none | Tower of Positive Memories |
+| Tower of Drugs | medium | medium negative | over time | Tower of Negative Memories |
 
 ## Minion Types
 
+siufhoiashfoihopsdhfowehf0w3foashfoias ouhefohdof hhofoiawpdp oahoa apjpascjh pohrpa 
