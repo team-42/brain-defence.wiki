@@ -1,4 +1,4 @@
-## tower types
+## Tower Types
 
 Possible effects for towers:
 - positive / negative damage
@@ -29,3 +29,6 @@ In the second iteration we can focus on tower enhancements
 | TikTok Tower | extreme high | high negative | high slow | Tower of Social Media |
 | Insta-Tower | medium | medium negative | small stun | Tower of Social Media |
 | Tower of Key Experience | slow | high positive | none | Tower of Positive Memories |
+
+## Minion Types
+
