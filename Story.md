@@ -16,9 +16,12 @@
 * Setting: A stressful day at the office.
 * Impressions: e-mails, phone calls, meetings, working on slides
 * Intro:
-  > [f:headache] Here we go. I can't say that I particularly like entering the office, but at least the headache starts to improve.
-  > [f:coffee] Here we go. I can't say that I particularly like entering the office, but at least I'm feeling better after the coffee.
-  > [else] Here we go. I can't say that I particularly like entering the office, but I'm feeling surprisingly good now.
+  * [f:headache]
+    > Here we go. I can't say that I particularly like entering the office, but at least the headache starts to improve.
+  * [f:coffee]
+    > Here we go. I can't say that I particularly like entering the office, but at least I'm feeling better after the coffee.
+  * [else]
+    > Here we go. I can't say that I particularly like entering the office, but I'm feeling surprisingly good now.
 * Events in the level:
   * [30% brain damage] -> activate flag [f:slides_suck]
   > Can't you just all leave me alone for once? I need to get those slides done.
@@ -29,8 +32,10 @@
 * Setting: Evening at home.
 * Impressions: boredom, [f:slides_suck] anxiety, [f:loneliness] loneliness, [30% brain damage] powerlessness
 * Intro:
-  > [f:slides_suck] Finally back at home. My slides kinda suck though, but I still hope the presentation tomorrow will go well.
-  > [else] Ah, home again. Not a lot of mails today, so I even managed to have lunch with Leyla.
+  * [f:slides_suck]
+    > Finally back at home. My slides kinda suck though, but I still hope the presentation tomorrow will go well.
+  * [else]
+    > Ah, home again. Not a lot of mails today, so I even managed to have lunch with Leyla.
 * Events in the level:
   * [30% brain damage]
     > It's Tuesday so usually I should at least do a home workout, but I'm really not feeling like it.
