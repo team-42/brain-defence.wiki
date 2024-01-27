@@ -1,3 +1,5 @@
+<img src="https://github.com/team-42/brain-defence/blob/main/brain-defence/resources/images/story/protagonist.jpg" width="400" />
+
 # Level 1 - Waking up
 * Setting: Waking up after a bad sleep.
 * Impressions: fatigue, headache, pressure
