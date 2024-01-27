@@ -33,4 +33,8 @@ In the second iteration we can focus on tower enhancements
 
 ## Minion Types
 
-siufhoiashfoihopsdhfowehf0w3foashfoias ouhefohdof hhofoiawpdp oahoa apjpascjh pohrpa 
+In the end it breaks down to either "Positive Aligned" or "Negative Aligned" minions.
+However, there are some base attributes for each base Minion:
+- Speed
+- HP / Resilience (Maximum of the emotion scale)
+- Unique Abilities (Story Mode)
