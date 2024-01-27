@@ -5,24 +5,35 @@
 * Impressions: fatigue, headache, pressure
 * Intro:
   > Oh damn, I had an awful night and I'm not feeling so well this morning...
-* Voice lines in the level:
-  * I better get some coffee to get me going.
-  * With my headache I'll hardly be able to work, but I have to get those slides done before tomorrow. Maybe I should have some painkillers.
+* Events in the level:
+  * [25% brain damage]
+    > I better get some coffee to get me going.
+  * [60% brain damage] -> activate flag [f:headache]
+    > With my headache I'll hardly be able to work, but I have to get those slides done before tomorrow. Maybe I should have some painkillers.
+  * [coffee tower] -> activate flag [f:coffee]
 
 # Level 2 - A day at the office
 * Setting: A stressful day at the office.
 * Impressions: e-mails, phone calls, meetings, working on slides
 * Intro:
-  > Here we go. I can't say that I particularly like entering the office, but at least the headache stars to improve.
-* Voice lines in the level:
-  * Can't you just all leave me alone for once? I need to get those slides done.
-  * Screw it, I think I should cancel my lunch with Leyla otherwise I'll have to stay here for an eternity.
+  > [f:headache] Here we go. I can't say that I particularly like entering the office, but at least the headache starts to improve.
+  > [f:coffee] Here we go. I can't say that I particularly like entering the office, but at least I'm feeling better after the coffee.
+  > [else] Here we go. I can't say that I particularly like entering the office, but I'm feeling surprisingly good now.
+* Events in the level:
+  * [30% brain damage] -> activate flag [f:slides_suck]
+  > Can't you just all leave me alone for once? I need to get those slides done.
+  * [60% brain damage] -> activate flag [f:loneliness]
+  > Screw it, I think I should cancel my lunch with Leyla otherwise I'll have to stay here for an eternity.
 
 # Level 3 - Back home
 * Setting: Evening at home.
-* Impressions: anxiety, powerlessness, boredom
+* Impressions: boredom, [f:slides_suck] anxiety, [f:loneliness] loneliness, [30% brain damage] powerlessness
 * Intro:
-  > Finally back at home. My slides kinda suck though, but I still hope the presentation tomorrow will go well.
-* Voice lines in the level:
-  * It's Tuesday so usually I should at least do a home workout, but I'm really not feeling like it.
-  * Now a beer would be perfect to relax.
+  > [f:slides_suck] Finally back at home. My slides kinda suck though, but I still hope the presentation tomorrow will go well.
+  > [else] Ah, home again. Not a lot of mails today, so I even managed to have lunch with Leyla.
+* Events in the level:
+  * [30% brain damage]
+    > It's Tuesday so usually I should at least do a home workout, but I'm really not feeling like it.
+  * [60% brain damage]
+    > I think I need a beer to relax now.
+  * [each beer tower] -> increase counter [c:beer]
