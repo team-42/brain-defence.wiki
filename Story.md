@@ -54,5 +54,7 @@ Protagonist: David Downs
   * [else]
     > Time to head for bed. Tomorrow will be a long day.
 * Events in the level:
-  * [40% brain damage] Wha... What was that? Just a dream... just a dream. Deep breaths, David. It's just your mind playing tricks again. Everything's okay. Just... just gotta shake it off.
+  * [40% brain damage]
+    > (startled, breathless): Wha... What was that? Just a dream... just a dream. Deep breaths, David. It's just your mind playing tricks again. Everything's okay. Just... just gotta shake it off.
   * [80% brain damage] 
+    > (jolting awake, panicked, breathless): N-no... Not again! What's happening to me? Heart racing, can't breathe... Everything's closing in... It's like I'm drowning... Got to... got to calm down. Focus, David, focus! You've been here before. You can get through this... Just breathe. In and out. You're okay, you're okay...
