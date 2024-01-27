@@ -38,3 +38,6 @@ However, there are some base attributes for each base Minion:
 - Speed
 - HP / Resilience (Maximum of the emotion scale)
 - Unique Abilities (Story Mode)
+
+## Story Mindmap
+https://xmind.app/m/QX7ULL
