@@ -1,6 +1,6 @@
 # Level 1 - Waking up
 * Setting: Waking up after a bad sleep.
-* Impressions: Fatigue, Headache, Pressure
+* Impressions: fatigue, headache, pressure
 * Intro:
   > Oh damn, I had an awful night and I'm not feeling so well this morning...
 * Voice lines in the level:
@@ -9,7 +9,7 @@
 
 # Level 2 - A day at the office
 * Setting: A stressful day at the office.
-* Impressions: E-Mails, phone calls, meetings, working on slides
+* Impressions: e-mails, phone calls, meetings, working on slides
 * Intro:
   > Here we go. I can't say that I particularly like entering the office, but at least the headache stars to improve.
 * Voice lines in the level:
@@ -18,7 +18,7 @@
 
 # Level 3 - Back home
 * Setting: Evening at home.
-* Impressions: Anxiety, powerlessness, boredom
+* Impressions: anxiety, powerlessness, boredom
 * Intro:
   > Finally back at home. My slides kinda suck though, but I still hope the presentation tomorrow will go well.
 * Voice lines in the level:
