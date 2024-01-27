@@ -1,3 +1,4 @@
+Protagonist: David Downs
 <img src="https://github.com/team-42/brain-defence/blob/main/braindefence/resources/images/story/protagonist.jpg" width="400" />
 
 # Level 1 - Waking up
@@ -37,8 +38,17 @@
   * [else]
     > Ah, home again. Not a lot of mails today, so I even managed to have lunch with Leyla.
 * Events in the level:
-  * [30% brain damage]
+  * [30% brain damage] -> activate flag [f:workout]
     > It's Tuesday so usually I should at least do a home workout, but I'm really not feeling like it.
   * [60% brain damage]
     > I think I need a beer to relax now.
   * [each beer tower] -> increase counter [c:beer]
+
+# Level 4 - Dreams
+* Setting: David goes to bed and is now faced with his dreams.
+* Impressions: rest (more with [f:workout]), desire, loneliness, [f:slides_suck] anxiety, [c:beer > 1] unrest
+* Intro:
+  * [f:workout]
+    > Cool, I even managed to complete a workout before bed and I feel really tired now.
+  * [else]
+    > Time to head for bed. Tomorrow will be a long day.
