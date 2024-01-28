@@ -58,3 +58,21 @@ Protagonist: David Downs
     > (startled, breathless): Wha... What was that? Just a dream... just a dream. Deep breaths, David. It's just your mind playing tricks again. Everything's okay. Just... just gotta shake it off.
   * [80% brain damage] 
     > (jolting awake, panicked, breathless): N-no... Not again! What's happening to me? Heart racing, can't breathe... Everything's closing in... It's like I'm drowning... Got to... got to calm down. Focus, David, focus! You've been here before. You can get through this... Just breathe. In and out. You're okay, you're okay...
+
+# Epilog
+  * [Overall brain damage > 300%] Mental breakdown
+    > (news reporter): The morning after David's hard night, neighbors heard loud noises from his apartment and called the police. It turned out that he smashed most of his furniture and injured himself in the process. He agreed to be taken to an asylum where he will most likely stay for the foreseeable future.
+  * [Overall brain damage > 200%] Job change with more happiness
+    > What a night. I'm not doing this any longer. Today I'll quit my job and find something new even if that means some hard times now.
+  * [Overall brain damage > 100%] Job change to circus director
+    > What a nice morning. I better get a coffee and check my mails. <break time="3s" /> Oh, what is that? <break time="1.5s" /> Let me see... Leyla's cousin has to resign his job for health reasons and Leyla thinks I could takeover because I hate my job anyway. <break time="1.5s" /> Ooooh, circus director what a cool idea. <break time="1.5s" /> "Yeah", I'm definitely down for that, screw my office job.
+  * [Overall brain damage <= 100%] Mind flayer transformation
+    > In the depths of my mind, amidst the chaos and the shadows, I found... "liberation". A metamorphosis, unforeseen, unfathomable. The darkness that once consumed me now empowers me, transforms me. I am "reborn", not as David Downs, but as something... "MORE".
+    >
+    > Through the labyrinth of my consciousness, I have discovered the secret to happiness. The key, hidden in the depths of despair, waiting to be unlocked. And "NOW", I hold it within me.
+    >
+    > I am the harbinger of joy, the conduit of euphoria. In consuming minds, I gift them release, freedom from the shackles of their own thoughts. Their fears, their worries, devoured, transformed into... bliss.
+    >
+    > The boundaries blur, the lines between self and other fade away. We are all connected, entwined in the cosmic dance of existence. And I, "I" am the orchestrator, the conductor of this symphony of enlightenment.
+    >
+    > Step into the light, embrace the unknown. Fear not the darkness within, for it is but a reflection of the light that shines brighter still. Together, we shall journey into the realms of boundless joy, transcending the limits of the mundane.
