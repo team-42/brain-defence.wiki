@@ -10,9 +10,8 @@ Protagonist: David Downs
 * Events in the level:
   * [25% brain damage]
     > I better get some coffee to get me going.
-  * [60% brain damage] -> activate flag [f:headache]
+  * [60% brain damage] -> activate [f:headache]
     > With my headache I'll hardly be able to work, but I have to get those slides done before tomorrow. Maybe I should have some painkillers.
-  * [coffee tower] -> activate flag [f:coffee]
 
 # Level 2 - A day at the office
 * Setting: A stressful day at the office.
@@ -20,9 +19,9 @@ Protagonist: David Downs
 * Intro:
   * [Level 1 final brain damage 100%]
     > Damn, no painkillers anymore. That's gonna be a hard day at work, but I have to get going now.
-  * [f:headache]
+  * [Level 1 final brain damage >60%]
     > Here we go. I can't say that I particularly like entering the office, but at least the headache starts to improve.
-  * [f:coffee]
+  * [Level 1 final brain damage >40%]
     > Here we go. I can't say that I particularly like entering the office, but at least I'm feeling better after the coffee.
   * [else]
     > Here we go. I can't say that I particularly like entering the office, but I'm feeling surprisingly good now.
