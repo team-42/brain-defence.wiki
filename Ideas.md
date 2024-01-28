@@ -10,7 +10,7 @@ Possible effects for towers:
 
 ### Tier 0 Tower (MVP - GGJ Mid-Term Presentation)
 In first iteration (MVP) we focus on basic tower. All towers are derived from a Basic Tower
-- BASIC Tower: Tower of Memories: medium fire rate, medium positive value
+- BASIC Tower: Tower of Simple Emotions: medium fire rate, medium positive value
 
 ### Tier 1 Towers (GGJ End Result)
 The first evolution of the BASIC Tower
