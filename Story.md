@@ -18,6 +18,8 @@ Protagonist: David Downs
 * Setting: A stressful day at the office.
 * Impressions: e-mails, phone calls, meetings, working on slides
 * Intro:
+  * [Level 1 final brain damage 100%]
+    > Damn, no painkillers anymore. That's gonna be a hard day at work, but I have to get going now.
   * [f:headache]
     > Here we go. I can't say that I particularly like entering the office, but at least the headache starts to improve.
   * [f:coffee]
